@@ -2,7 +2,7 @@
 
 **Portfolio author** Cierra Jennings
 
-Harborline is a fictional provider of a municipal casework portal. This case study examines how the company could protect resident records, reduce third-party exposure, and verify that its security controls work.
+Fictional govtech assessment mapping all 93 ISO 27001 Annex A controls, with a NIST RMF risk register, weighted vendor assessments, and simulated security awareness results.
 
 | Deliverable | Contents |
 | --- | --- |
